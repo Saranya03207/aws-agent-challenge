@@ -1,0 +1,33 @@
+{
+  "docstore": {
+    "860bdfb4-a3bd-4744-9fed-86b79c3730ee": {
+      "data": "specific area",
+      "entity_type": "COMPOUND",
+      "linked_memory_ids": [
+        "f435f128-bd57-4c98-841c-8d69e5a6ffe8"
+      ],
+      "user_id": "thamarai"
+    },
+    "71cd863c-ace8-4e44-9976-be6f624bed51": {
+      "data": "coding interest",
+      "entity_type": "COMPOUND",
+      "linked_memory_ids": [
+        "f435f128-bd57-4c98-841c-8d69e5a6ffe8"
+      ],
+      "user_id": "thamarai"
+    },
+    "27563895-b36f-48d5-9d09-809e2baaebc7": {
+      "data": "Saranya",
+      "entity_type": "PROPER",
+      "linked_memory_ids": [
+        "2ca20ee8-59b4-440d-ac9d-e876bfffd257"
+      ],
+      "user_id": "saranya"
+    }
+  },
+  "index_to_id": {
+    "0": "860bdfb4-a3bd-4744-9fed-86b79c3730ee",
+    "1": "71cd863c-ace8-4e44-9976-be6f624bed51",
+    "2": "27563895-b36f-48d5-9d09-809e2baaebc7"
+  }
+}

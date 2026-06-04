@@ -1,0 +1,15 @@
+{
+  "docstore": {
+    "c026eaa7-d7ab-4dad-a3b0-cf46bd9222e1": {
+      "data": "Saranya",
+      "entity_type": "PROPER",
+      "linked_memory_ids": [
+        "bfa791f1-1334-43ef-8e56-c302e672f13e"
+      ],
+      "user_id": "Saranya"
+    }
+  },
+  "index_to_id": {
+    "0": "c026eaa7-d7ab-4dad-a3b0-cf46bd9222e1"
+  }
+}

@@ -1,0 +1,4 @@
+mem0ai
+faiss-cpu
+strands-agents
+python-dateutil

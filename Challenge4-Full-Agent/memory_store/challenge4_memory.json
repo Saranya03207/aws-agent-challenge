@@ -1,0 +1,46 @@
+{
+  "docstore": {
+    "d920d54c-dcbf-4129-bcd1-f4e61640ea50": {
+      "user_id": "thamarai",
+      "data": "User said: User is a good student and enjoys coding",
+      "text_lemmatized": "user say user good student enjoy cod coding",
+      "hash": "d43996c88c1c5f923bbeb0c447f8a350",
+      "created_at": "2026-06-03T19:47:26.236683+00:00",
+      "updated_at": "2026-06-03T19:47:26.236683+00:00",
+      "attributed_to": "user"
+    },
+    "f435f128-bd57-4c98-841c-8d69e5a6ffe8": {
+      "user_id": "thamarai",
+      "data": "Assistant asked about specific area of coding interest",
+      "text_lemmatized": "assistant ask specific area cod coding interest",
+      "hash": "0c1ac7fe74bedf2d83a336942ffbcb09",
+      "created_at": "2026-06-03T19:47:26.306386+00:00",
+      "updated_at": "2026-06-03T19:47:26.306386+00:00",
+      "attributed_to": "assistant"
+    },
+    "2ca20ee8-59b4-440d-ac9d-e876bfffd257": {
+      "user_id": "saranya",
+      "data": "User is interested in coding and has a name, Am Saranya",
+      "text_lemmatized": "user interested cod coding saranya",
+      "hash": "7ad047b23af7078f55f18473ce27a346",
+      "created_at": "2026-06-03T20:06:09.384969+00:00",
+      "updated_at": "2026-06-03T20:06:09.384969+00:00",
+      "attributed_to": "user"
+    },
+    "0ed00e5c-bc76-4485-bbdb-3796113137fb": {
+      "user_id": "saranya",
+      "data": "Assistant asked about the user's area of interest in coding",
+      "text_lemmatized": "assistant ask user area interest cod coding",
+      "hash": "f45f7318b9da1812b681b8ac37d2fdd1",
+      "created_at": "2026-06-03T20:06:12.344928+00:00",
+      "updated_at": "2026-06-03T20:06:12.344928+00:00",
+      "attributed_to": "assistant"
+    }
+  },
+  "index_to_id": {
+    "0": "d920d54c-dcbf-4129-bcd1-f4e61640ea50",
+    "1": "f435f128-bd57-4c98-841c-8d69e5a6ffe8",
+    "2": "2ca20ee8-59b4-440d-ac9d-e876bfffd257",
+    "3": "0ed00e5c-bc76-4485-bbdb-3796113137fb"
+  }
+}

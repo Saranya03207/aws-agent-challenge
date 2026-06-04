@@ -1,0 +1,26 @@
+{
+  "docstore": {
+    "cf38beaa-75f8-49e0-9d41-2448ebe99c97": {
+      "user_id": "Saranya",
+      "data": "Saranya enjoys coding",
+      "text_lemmatized": "saranya enjoy cod coding",
+      "hash": "5396ed5e802f4f42dadc0aa6f95fc788",
+      "created_at": "2026-06-03T19:32:15.368415+00:00",
+      "updated_at": "2026-06-03T19:32:15.368415+00:00",
+      "attributed_to": "user"
+    },
+    "bfa791f1-1334-43ef-8e56-c302e672f13e": {
+      "user_id": "Saranya",
+      "data": "Assistant has noted Saranya's interest in coding and will tailor responses accordingly",
+      "text_lemmatized": "assistant note saranya interest coding tailor response accordingly",
+      "hash": "9734e7f17c1ba185f8e71e6aff93d792",
+      "created_at": "2026-06-03T19:32:15.377915+00:00",
+      "updated_at": "2026-06-03T19:32:15.377915+00:00",
+      "attributed_to": "assistant"
+    }
+  },
+  "index_to_id": {
+    "0": "cf38beaa-75f8-49e0-9d41-2448ebe99c97",
+    "1": "bfa791f1-1334-43ef-8e56-c302e672f13e"
+  }
+}
